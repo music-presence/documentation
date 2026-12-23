@@ -381,7 +381,7 @@ a.mp-platform {
 
 <script>
 (function () {
-  const DATA_URL = 'https://live.musicpresence.app/v3/players.json';
+  const DATA_URL = 'https://live.musicpresence.app/v4/players.json';
   let originalPlayers = [];
   let players = [];
   let icons = {};
@@ -406,13 +406,10 @@ a.mp-platform {
             p.add(':' + id);
         }
     }
-    if (s.win_winrt || s.win_legacy) p.add('Windows');
-    if (s.mac_mediaremote || s.mac_nowplaying) p.add('Mac');
+    if (s.win_smtc) p.add('Windows');
+    if (s.mac_bundle) p.add('Mac');
     if (s.lin_mpris) p.add('Linux');
     if (s.web_domain) p.add('Web');
-    if (player.experimental && player.experimental.lin_mpris_identity) p.add('Linux');
-    if (player.experimental && player.experimental.win_winrt_identity) p.add('Windows');
-    if (player.experimental && player.experimental.mac_mediaremote_identity) p.add('Mac');
     let isDesktop = false;
     if (normalizeDesktop && p.has('Windows') && p.has('Mac') && p.has('Linux')) {
         p.delete('Windows');
