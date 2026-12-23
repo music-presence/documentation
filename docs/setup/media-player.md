@@ -81,13 +81,13 @@ img[src*="/logo-128.png"] {
 
 This guide covers how to set up Music Presence with your media player.
 
-## Overview
+## Instructions
 
 1. First, check if your media player is in the list of [supported media players](../media-players/index.md){ target="_blank" }
 2. If your media player is listed, but not detected, read these sections carefully:
     - [Media player configuration](#media-player-configuration): You might need to enable a specific setting in your media player or it might need a plugin or helper program to be detected
     - [Media players with known issues](#media-players-with-known-issues): Some media players have limitations
-    - [Websites and browser support](#websites-and-browser-support): Websites are not supported yet, with a few exceptions. You need to install a desktop application for now
+    - [Websites and browser support](#websites-and-browser-support): Websites are not supported yet, with a few exceptions. You likely need to install a desktop application for now
 3. If your media player is still not detected, follow these steps:
     - Check, if your media player installation fulfills the [minimum requirements](#minimum-requirements)
     - If it does, follow the steps to [add support for your media player](#adding-support-for-a-media-player)
